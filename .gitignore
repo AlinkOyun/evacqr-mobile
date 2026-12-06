@@ -1,0 +1,54 @@
+# Built application files
+*.apk
+*.aab
+*.ap_
+*.dex
+*.class
+
+# Files for the Android Profiler
+*.hprof
+
+# Local configuration file (sdk path, etc)
+local.properties
+
+# Log files
+*.log
+
+# Android Studio generated files
+captures/
+.externalNativeBuild/
+.cxx/
+output-metadata.json
+
+# Gradle files
+.gradle/
+.kotlin/
+build/
+*/build/
+
+# Signing / Keystore files (храните ключи отдельно и не коммитьте)
+*.jks
+*.keystore
+
+# IntelliJ / Android Studio IDE files
+*.iml
+.idea/
+.idea/workspace.xml
+.idea/tasks.xml
+.idea/navEditor.xml
+.idea/assetWizardSettings.xml
+.idea/dictionaries/
+.idea/caches/
+.idea/libraries/
+.idea/misc.xml
+.idea/deploymentTargetDropDown.xml
+.idea/render.experimental.xml
+
+# OS-specific files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db

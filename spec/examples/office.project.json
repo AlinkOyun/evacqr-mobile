@@ -1,0 +1,181 @@
+{
+  "name": "Тестовый офис",
+  "floors": [
+    {
+      "id": 1,
+      "label": "1F",
+      "grid_log2": 7,
+      "orientation": 0,
+      "scale_cm": 40,
+      "walls": [
+        {
+          "points": [
+            [
+              5,
+              5
+            ],
+            [
+              120,
+              5
+            ],
+            [
+              120,
+              90
+            ],
+            [
+              5,
+              90
+            ]
+          ],
+          "closed": true,
+          "width": 4,
+          "kind": "outer"
+        },
+        {
+          "points": [
+            [
+              60,
+              5
+            ],
+            [
+              60,
+              90
+            ]
+          ],
+          "width": 2,
+          "kind": "partition"
+        }
+      ],
+      "openings": [
+        {
+          "type": "door",
+          "swing": "left",
+          "a": [
+            60,
+            40
+          ],
+          "b": [
+            60,
+            46
+          ]
+        },
+        {
+          "type": "double",
+          "swing": "right",
+          "a": [
+            5,
+            26
+          ],
+          "b": [
+            5,
+            34
+          ]
+        },
+        {
+          "type": "fire",
+          "swing": "left",
+          "a": [
+            120,
+            71
+          ],
+          "b": [
+            120,
+            79
+          ]
+        }
+      ],
+      "exits": [
+        {
+          "id": 1,
+          "pos": [
+            5,
+            30
+          ],
+          "type": "outside",
+          "accessible": "yes"
+        },
+        {
+          "id": 2,
+          "pos": [
+            120,
+            75
+          ],
+          "type": "emergency",
+          "accessible": "unknown"
+        }
+      ],
+      "qr_points": [
+        {
+          "id": 1,
+          "pos": [
+            30,
+            20
+          ],
+          "orientation": 2
+        }
+      ],
+      "routes": [
+        {
+          "id": 1,
+          "qr": 1,
+          "exit": 1,
+          "kind": "main",
+          "priority": 0,
+          "points": [
+            [
+              30,
+              20
+            ],
+            [
+              30,
+              30
+            ],
+            [
+              5,
+              30
+            ]
+          ],
+          "approved": {
+            "by": "Иванов И.И., инженер ПБ",
+            "date": "2026-12-05",
+            "fingerprint": "3b06b2a6ff5672f2c5eb548588ae4e6795de2aa348c803b0a0893b8e512b5bce"
+          }
+        },
+        {
+          "id": 2,
+          "qr": 1,
+          "exit": 2,
+          "kind": "alternate",
+          "priority": 1,
+          "points": [
+            [
+              30,
+              20
+            ],
+            [
+              30,
+              43
+            ],
+            [
+              90,
+              43
+            ],
+            [
+              90,
+              75
+            ],
+            [
+              120,
+              75
+            ]
+          ],
+          "approved": {
+            "by": "Иванов И.И., инженер ПБ",
+            "date": "2026-12-05",
+            "fingerprint": "1cee8c6c91a8a54c3a6ff6297c246d2caca6149180b68b9d33ce34217c548adc"
+          }
+        }
+      ]
+    }
+  ]
+}

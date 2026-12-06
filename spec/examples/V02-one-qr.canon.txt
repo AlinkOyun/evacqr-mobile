@@ -1,0 +1,8 @@
+EVACQR-CANON 1
+floor_id=1
+qr=1 id=1 pos=10,20 orientation=2
+grid_log2=7 orientation=0 scale_cm=40 label_hex=3146
+walls=0
+openings=0
+exits=0
+routes=0

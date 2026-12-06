@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.evacqr.android",
+      "sha256_cert_fingerprints": [
+        "D2:08:6F:46:F8:E8:E5:B2:5B:48:EE:A1:36:56:19:15:26:F4:3B:A1:D0:37:67:B5:67:82:57:6C:A0:CE:5E:63"
+      ]
+    }
+  }
+]

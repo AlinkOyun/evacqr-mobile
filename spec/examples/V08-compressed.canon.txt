@@ -1,0 +1,55 @@
+EVACQR-CANON 1
+floor_id=2
+qr=1 id=7 pos=62,64 orientation=0
+grid_log2=7 orientation=0 scale_cm=40 label_hex=3246
+walls=20
+wall kind=0 width=2 closed=1 pts=4,4;26,4;26,26;4,26
+wall kind=0 width=2 closed=1 pts=28,4;50,4;50,26;28,26
+wall kind=0 width=2 closed=1 pts=52,4;74,4;74,26;52,26
+wall kind=0 width=2 closed=1 pts=76,4;98,4;98,26;76,26
+wall kind=0 width=2 closed=1 pts=100,4;122,4;122,26;100,26
+wall kind=0 width=2 closed=1 pts=4,32;26,32;26,54;4,54
+wall kind=0 width=2 closed=1 pts=28,32;50,32;50,54;28,54
+wall kind=0 width=2 closed=1 pts=52,32;74,32;74,54;52,54
+wall kind=0 width=2 closed=1 pts=76,32;98,32;98,54;76,54
+wall kind=0 width=2 closed=1 pts=100,32;122,32;122,54;100,54
+wall kind=0 width=2 closed=1 pts=4,60;26,60;26,82;4,82
+wall kind=0 width=2 closed=1 pts=28,60;50,60;50,82;28,82
+wall kind=0 width=2 closed=1 pts=52,60;74,60;74,82;52,82
+wall kind=0 width=2 closed=1 pts=76,60;98,60;98,82;76,82
+wall kind=0 width=2 closed=1 pts=100,60;122,60;122,82;100,82
+wall kind=0 width=2 closed=1 pts=4,88;26,88;26,110;4,110
+wall kind=0 width=2 closed=1 pts=28,88;50,88;50,110;28,110
+wall kind=0 width=2 closed=1 pts=52,88;74,88;74,110;52,110
+wall kind=0 width=2 closed=1 pts=76,88;98,88;98,110;76,110
+wall kind=0 width=2 closed=1 pts=100,88;122,88;122,110;100,110
+openings=20
+opening type=1 swing=1 a=12,26 b=18,26
+opening type=1 swing=1 a=36,26 b=42,26
+opening type=1 swing=1 a=60,26 b=66,26
+opening type=1 swing=1 a=84,26 b=90,26
+opening type=1 swing=1 a=108,26 b=114,26
+opening type=1 swing=1 a=12,54 b=18,54
+opening type=1 swing=1 a=36,54 b=42,54
+opening type=1 swing=1 a=60,54 b=66,54
+opening type=1 swing=1 a=84,54 b=90,54
+opening type=1 swing=1 a=108,54 b=114,54
+opening type=1 swing=1 a=12,82 b=18,82
+opening type=1 swing=1 a=36,82 b=42,82
+opening type=1 swing=1 a=60,82 b=66,82
+opening type=1 swing=1 a=84,82 b=90,82
+opening type=1 swing=1 a=108,82 b=114,82
+opening type=1 swing=1 a=12,110 b=18,110
+opening type=1 swing=1 a=36,110 b=42,110
+opening type=1 swing=1 a=60,110 b=66,110
+opening type=1 swing=1 a=84,110 b=90,110
+opening type=1 swing=1 a=108,110 b=114,110
+exits=4
+exit id=1 pos=4,122 type=0 accessible=0
+exit id=2 pos=44,122 type=0 accessible=0
+exit id=3 pos=84,122 type=0 accessible=0
+exit id=4 pos=124,122 type=0 accessible=0
+routes=3
+route id=1 to=1 kind=0 priority=0 pts=62,64;62,116;4,116;4,122
+route id=2 to=2 kind=0 priority=1 pts=62,64;62,116;44,116;44,122
+route id=3 to=3 kind=0 priority=2 pts=62,64;62,116;84,116;84,122

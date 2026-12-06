@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">EVACQR</string>
+
+    <string name="waiting_title">Наведите камеру на код EVACQR</string>
+    <string name="waiting_body">Откройте стандартную камеру телефона, наведите её на QR-код эвакуационного плана и нажмите на появившуюся ссылку. Приложение откроется само.</string>
+
+    <string name="error_title">Не удалось показать план</string>
+    <string name="error_rescan">Код повреждён или не поддерживается. Отсканируйте его ещё раз. Если не получается, ориентируйтесь по официальным указателям и указаниям персонала.</string>
+    <string name="error_update">Для этого кода нужна более новая версия приложения. Обновите EVACQR. Пока ориентируйтесь по официальным указателям и указаниям персонала.</string>
+    <string name="error_admin">Код содержит ошибку. Сообщите об этом администрации здания. Пока ориентируйтесь по официальным указателям и указаниям персонала.</string>
+
+    <string name="banner_main">Дополнительное средство. Не заменяет официальные планы эвакуации, указатели и указания персонала.</string>
+    <string name="banner_more">Подробнее</string>
+    <string name="banner_close">Закрыть</string>
+    <string name="banner_details_title">Важно</string>
+    <string name="banner_details_body">План и маршруты записаны в QR-коде заранее. Они не отражают текущую обстановку: пожар, задымление, блокировку выходов.\n\nМаршрут не гарантирует безопасность. Если путь закрыт или опасен, выбирайте другой выход и следуйте указаниям персонала и пожарной сигнализации.\n\nДанные кода в этой версии не подписаны: подлинность плана не проверяется.</string>
+
+    <string name="you_are_here">Вы здесь</string>
+    <string name="floor_fmt">Этаж: %1$s</string>
+    <string name="accessible_mode">Маршруты для маломобильных</string>
+    <string name="no_accessible">Подтверждённых маршрутов для маломобильных нет. Обратитесь к персоналу.</string>
+    <string name="no_routes">В этом коде нет маршрутов. Ориентируйтесь по официальным указателям.</string>
+    <string name="route_main">Основной</string>
+    <string name="route_alt">Запасной</string>
+    <string name="route_acc">Для маломобильных</string>
+    <string name="exit_outside">Выход</string>
+    <string name="exit_emergency">Аварийный</string>
+    <string name="exit_stairs">Лестница</string>
+    <string name="exit_refuge">Зона ожидания</string>
+    <string name="route_length_fmt">≈ %1$d м</string>
+</resources>
